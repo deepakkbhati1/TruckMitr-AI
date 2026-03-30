@@ -1,5 +1,16 @@
 import './style.css';
 
+// ─── Production Backend URL ───────────────────────────────────────────────────
+const BACKEND_URL = 'https://truckmitr-ai.onrender.com';
+
+// ─── Keep-Alive Ping (prevents Render free tier from sleeping) ────────────────
+// Pings the backend every 10 minutes silently to keep it warm
+const keepAlive = () => {
+  fetch(`${BACKEND_URL}/suggestions`).catch(() => {}); // silent — no error shown to user
+};
+setInterval(keepAlive, 10 * 60 * 1000); // every 10 minutes
+keepAlive(); // also ping immediately on page load to warm it up
+
 const form = document.getElementById('valuationForm');
 const sections = document.querySelectorAll('.form-section');
 const steps = document.querySelectorAll('.step');
@@ -22,7 +33,7 @@ let globalSuggestions = { brand: [], model: [], location: [] };
 // Fetch and populate suggestions
 async function fetchSuggestions() {
   try {
-    const response = await fetch('http://127.0.0.1:8000/suggestions');
+    const response = await fetch(`${BACKEND_URL}/suggestions`);
     if (!response.ok) return;
     globalSuggestions = await response.json();
     
@@ -184,7 +195,7 @@ form.addEventListener('submit', async (e) => {
   submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Analyzing...';
 
   try {
-    const response = await fetch('http://127.0.0.1:8000/predict_truck_price', {
+    const response = await fetch(`${BACKEND_URL}/predict_truck_price`, {
       method: 'POST',
       body: formData
     });
@@ -285,7 +296,7 @@ if (submitFeedbackBtn) {
     submitFeedbackBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Saving...';
     
     try {
-      const response = await fetch('http://127.0.0.1:8000/submit_feedback', {
+      const response = await fetch(`${BACKEND_URL}/submit_feedback`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
