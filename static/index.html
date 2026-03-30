@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TruckMitr AI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/static/style.css?v=1.2" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div
+        style="background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); padding: 15px; border-radius: 20px; display: inline-block; box-shadow: var(--shadow); border: 1px solid var(--glass-border); margin-bottom: 25px;">
+        <img src="/static/logo.png" alt="TruckMitr Logo" style="height: 60px; display: block;">
+      </div>
+      <div class="logo">TruckMitr AI</div>
+      <div class="subtitle">Next-Gen Used Truck Valuation System</div>
+      <div style="height: 2px; width: 60px; background: var(--primary); margin: 20px auto; border-radius: 2px; opacity: 0.5;"></div>
+    </header>
+
+    <div class="steps">
+      <div class="step active" data-step="1">1</div>
+      <div class="step" data-step="2">2</div>
+      <div class="step" data-step="3">3</div>
+    </div>
+
+    <div class="valuation-card">
+      <form id="valuationForm">
+        <!-- Step 1: Technical Details -->
+        <div class="form-section active" id="step1">
+          <h3><i class="fas fa-truck-metadata"></i> Truck Technical Details</h3>
+          <p style="margin-bottom: 25px; color: var(--text-muted);">Enter the core technical specifications of your
+            truck.</p>
+
+          <div class="grid">
+            <div class="input-group autocomplete-container">
+              <label>Brand</label>
+              <input type="text" name="brand" id="brandInput" placeholder="e.g. Tata, Mahindra" required autocomplete="off" />
+              <div id="brandSuggestions" class="autocomplete-dropdown"></div>
+            </div>
+            <div class="input-group autocomplete-container">
+              <label>Model</label>
+              <input type="text" name="model" id="modelInput" placeholder="e.g. LPT 1613, Signa 4825" required autocomplete="off" />
+              <div id="modelSuggestions" class="autocomplete-dropdown"></div>
+            </div>
+            <div class="input-group">
+              <label>Manufacturing Year</label>
+              <input type="number" name="year" min="2000" max="2026" value="2020" required />
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="input-group">
+              <label>Kilometers Driven</label>
+              <input type="number" name="km_driven" placeholder="Total distance" required />
+            </div>
+            <div class="input-group">
+              <label>Previous Owners</label>
+              <input type="number" name="owner_count" min="1" max="5" value="1" required />
+            </div>
+            <div class="input-group">
+              <label>Fuel Type</label>
+              <select name="fuel_type" required>
+                <option value="Diesel">Diesel</option>
+                <option value="CNG">CNG</option>
+                <option value="Electric">Electric</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="input-group">
+              <label>Body Type</label>
+              <select name="body_type" required>
+                <option value="Open Body">Open Body</option>
+                <option value="Container">Container</option>
+                <option value="Tipper">Tipper</option>
+                <option value="Tanker">Tanker</option>
+                <option value="Chassis Only">Chassis Only</option>
+              </select>
+            </div>
+            <div class="input-group autocomplete-container">
+              <label>Location (City)</label>
+              <input type="text" name="location" id="locationInput" placeholder="e.g. Mumbai, Delhi" required autocomplete="off" />
+              <div id="locationSuggestions" class="autocomplete-dropdown"></div>
+            </div>
+            <div class="input-group">
+              <label>Accident History</label>
+              <select name="accident_history">
+                <option value="false">No Major Accidents</option>
+                <option value="true">Previous Repairs/Accidents</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: visual condition -->
+        <div class="form-section" id="step2">
+          <h3><i class="fas fa-camera"></i> Visual Condition Assessment</h3>
+          <p style="margin-bottom: 25px; color: var(--text-muted);">Please upload clear images from different angles for
+            AI analysis.</p>
+
+          <div class="image-grid">
+            <div class="image-picker">
+              <i class="fas fa-camera-rotate"></i>
+              <span>Front View</span>
+              <div class="img-actions">
+                <button type="button" class="img-btn" onclick="triggerUpload('img_front')">
+                  <i class="fas fa-image"></i> Gallery
+                </button>
+                <button type="button" class="img-btn" onclick="triggerCamera('img_front')">
+                  <i class="fas fa-camera"></i> Camera
+                </button>
+              </div>
+              <input type="file" id="img_front" name="images" accept="image/*" onchange="previewImage(this)" required style="display: none;" />
+              <img src="" class="image-preview" />
+            </div>
+            
+            <div class="image-picker">
+              <i class="fas fa-angle-left"></i>
+              <span>Left Side</span>
+              <div class="img-actions">
+                <button type="button" class="img-btn" onclick="triggerUpload('img_left')">
+                  <i class="fas fa-image"></i> Gallery
+                </button>
+                <button type="button" class="img-btn" onclick="triggerCamera('img_left')">
+                  <i class="fas fa-camera"></i> Camera
+                </button>
+              </div>
+              <input type="file" id="img_left" name="images" accept="image/*" onchange="previewImage(this)" required style="display: none;" />
+              <img src="" class="image-preview" />
+            </div>
+            
+            <div class="image-picker">
+              <i class="fas fa-angle-right"></i>
+              <span>Right Side</span>
+              <div class="img-actions">
+                <button type="button" class="img-btn" onclick="triggerUpload('img_right')">
+                  <i class="fas fa-image"></i> Gallery
+                </button>
+                <button type="button" class="img-btn" onclick="triggerCamera('img_right')">
+                  <i class="fas fa-camera"></i> Camera
+                </button>
+              </div>
+              <input type="file" id="img_right" name="images" accept="image/*" onchange="previewImage(this)" required style="display: none;" />
+              <img src="" class="image-preview" />
+            </div>
+            
+            <div class="image-picker">
+              <i class="fas fa-backward"></i>
+              <span>Rear View</span>
+              <div class="img-actions">
+                <button type="button" class="img-btn" onclick="triggerUpload('img_rear')">
+                  <i class="fas fa-image"></i> Gallery
+                </button>
+                <button type="button" class="img-btn" onclick="triggerCamera('img_rear')">
+                  <i class="fas fa-camera"></i> Camera
+                </button>
+              </div>
+              <input type="file" id="img_rear" name="images" accept="image/*" onchange="previewImage(this)" required style="display: none;" />
+              <img src="" class="image-preview" />
+            </div>
+            
+            <div class="image-picker">
+              <i class="fas fa-couch"></i>
+              <span>Interior/Dash</span>
+              <div class="img-actions">
+                <button type="button" class="img-btn" onclick="triggerUpload('img_interior')">
+                  <i class="fas fa-image"></i> Gallery
+                </button>
+                <button type="button" class="img-btn" onclick="triggerCamera('img_interior')">
+                  <i class="fas fa-camera"></i> Camera
+                </button>
+              </div>
+              <input type="file" id="img_interior" name="images" accept="image/*" onchange="previewImage(this)" required style="display: none;" />
+              <img src="" class="image-preview" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3: results -->
+        <div class="form-section" id="step3">
+          <div class="result-card">
+            <h3><i class="fas fa-chart-line"></i> AI Valuation Result</h3>
+            <p style="color: var(--text-muted);">Based on market data and condition analysis.</p>
+
+            <div class="price-display" id="estimatedPrice">₹ 0</div>
+
+            <div style="display: flex; justify-content: space-around; margin: 30px 0;">
+              <div>
+                <span style="display: block; color: var(--text-muted); font-size: 0.8rem;">Quick Sale</span>
+                <strong id="quickSalePrice">₹ 0</strong>
+              </div>
+              <div>
+                <span style="display: block; color: var(--text-muted); font-size: 0.8rem;">Fair Market</span>
+                <strong id="fairMarketPrice">₹ 0</strong>
+              </div>
+            </div>
+
+            <div style="text-align: left; margin-bottom: 20px;">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                <span style="font-size: 0.9rem;">Prediction Confidence</span>
+                <span id="confidenceValue" style="font-size: 0.9rem; font-weight: 600;">0%</span>
+              </div>
+              <div class="confidence-meter">
+                <div class="confidence-fill" id="confidenceFill"></div>
+              </div>
+            </div>
+
+            <div id="conditionReport"
+              style="text-align: left; padding: 15px; background: rgba(0,0,0,0.1); border: 1px solid var(--border); border-radius: 10px; font-size: 0.9rem;">
+              <!-- Dynamic details -->
+            </div>
+
+            <!-- Expert Feedback Loop (Manual Training) -->
+            <div id="feedbackSection"
+              style="display: none; margin-top: 25px; border-top: 2px dashed var(--border); padding-top: 20px;">
+              <h4 style="font-size: 1rem; margin-bottom: 10px; color: var(--primary);">
+                <i class="fas fa-user-tie"></i> Expert Verification
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 15px;">
+                Is the AI assessment correct? Adjust the score if needed to help the AI learn.
+              </p>
+              <div style="margin-bottom: 15px;">
+                <label style="display: flex; justify-content: space-between; font-size: 0.9rem; font-weight: 600;">
+                  Corrected Condition Score: <span id="expertScoreValue">85</span>/100
+                </label>
+                <input type="range" id="expertScoreRange" min="1" max="100" value="85"
+                  style="width: 100%; margin-top: 10px;">
+              </div>
+              <button type="button" class="btn" id="submitFeedbackBtn" style="width: 100%; justify-content: center;">
+                Confirm & Add to Training Set <i class="fas fa-graduation-cap"></i>
+              </button>
+            </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button type="button" class="btn btn-secondary" id="prevBtn" style="visibility: visible;">Reset</button>
+          <button type="button" class="btn" id="nextBtn">Next Section <i class="fas fa-arrow-right"></i></button>
+          <button type="submit" class="btn" id="submitBtn" style="display: none;">Generate Valuation <i
+              class="fas fa-sparkles"></i></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/main.js?v=1.2"></script>
+
+  <!-- Custom Confirmation Modal -->
+  <div id="confirmModal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <i class="fas fa-question-circle"></i>
+      </div>
+      <h4 class="modal-title" id="modalTitle">Confirmation</h4>
+      <p class="modal-text" id="modalMessage">Are you sure you want to proceed?</p>
+      <div class="modal-actions">
+        <button type="button" class="btn modal-btn-no" id="modalNo">No, Cancel</button>
+        <button type="button" class="btn modal-btn-yes" id="modalYes">Yes, Proceed</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

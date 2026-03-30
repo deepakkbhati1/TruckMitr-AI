@@ -1,0 +1,501 @@
+brand,year,km_driven,owner_count,fuel_type,body_type,location,accident_history,condition_score,price
+Eicher,2022,415838,3,CNG,Trailer,Pune,0,53,390731
+Mahindra,2015,114820,2,CNG,Tipper,Hyderabad,0,93,200000
+Eicher,2014,264176,2,CNG,Trailer,Chennai,0,88,200000
+Ashok Leyland,2021,577035,3,CNG,Tanker,Chennai,0,93,515014
+Tata,2012,381236,3,Diesel,Trailer,Mumbai,0,33,200000
+Tata,2021,289629,2,CNG,Open Body,Delhi,0,89,710971
+Eicher,2022,156530,2,Diesel,Tipper,Delhi,0,31,283203
+Ashok Leyland,2013,221829,1,Diesel,Container,Delhi,0,91,200000
+Eicher,2023,585822,2,Diesel,Tipper,Mumbai,1,82,398801
+Ashok Leyland,2018,792139,1,Diesel,Trailer,Pune,0,38,200000
+Tata,2021,183767,3,Diesel,Tanker,Mumbai,0,64,555976
+Tata,2020,350804,2,Diesel,Container,Mumbai,1,41,200000
+Ashok Leyland,2010,401279,3,Diesel,Trailer,Bangalore,0,64,200000
+Tata,2012,189182,2,Diesel,Open Body,Pune,0,43,200000
+Mahindra,2018,268126,2,CNG,Tipper,Pune,0,81,359214
+BharatBenz,2013,461357,1,Diesel,Trailer,Bangalore,0,42,200000
+Mahindra,2012,429989,2,CNG,Trailer,Hyderabad,0,35,200000
+Eicher,2021,250235,2,CNG,Tanker,Delhi,0,91,682371
+Tata,2010,702664,3,CNG,Open Body,Chennai,0,32,200000
+Mahindra,2018,278576,3,CNG,Tipper,Bangalore,0,81,356167
+Tata,2023,489792,2,CNG,Tipper,Hyderabad,0,32,270250
+Tata,2014,790976,1,Diesel,Open Body,Delhi,0,83,200000
+BharatBenz,2010,367824,3,CNG,Container,Pune,0,61,200000
+Eicher,2016,672794,3,Diesel,Trailer,Chennai,1,40,200000
+Tata,2018,660490,2,CNG,Trailer,Bangalore,0,88,292552
+Eicher,2012,609042,3,Diesel,Tipper,Chennai,1,69,200000
+Ashok Leyland,2017,349648,3,CNG,Open Body,Mumbai,0,60,200000
+Ashok Leyland,2012,197718,2,CNG,Open Body,Chennai,0,31,200000
+Tata,2023,167796,3,Diesel,Open Body,Mumbai,0,77,857566
+Mahindra,2013,580583,2,CNG,Open Body,Chennai,0,65,200000
+Eicher,2023,753714,2,Diesel,Tanker,Mumbai,0,83,470757
+Mahindra,2022,686584,1,CNG,Open Body,Hyderabad,0,49,271030
+Mahindra,2010,306687,3,Diesel,Trailer,Bangalore,0,56,200000
+Mahindra,2011,410032,3,CNG,Open Body,Pune,0,77,200000
+Mahindra,2013,677234,1,CNG,Open Body,Chennai,1,75,200000
+BharatBenz,2015,228274,1,Diesel,Trailer,Mumbai,0,89,200000
+Tata,2013,115726,1,Diesel,Open Body,Bangalore,0,54,200000
+Ashok Leyland,2024,415890,2,CNG,Container,Hyderabad,0,56,509965
+Ashok Leyland,2011,226089,1,CNG,Open Body,Mumbai,0,77,200000
+BharatBenz,2019,200262,2,Diesel,Container,Mumbai,0,89,712568
+Ashok Leyland,2016,270984,1,CNG,Open Body,Hyderabad,0,44,200000
+Eicher,2011,716326,3,CNG,Tanker,Mumbai,0,91,200000
+BharatBenz,2015,105609,2,CNG,Open Body,Chennai,0,44,200000
+Mahindra,2021,163632,1,CNG,Tipper,Chennai,0,35,280637
+BharatBenz,2013,512894,3,Diesel,Tipper,Pune,1,59,200000
+Mahindra,2010,648135,3,Diesel,Tipper,Delhi,0,91,200000
+Tata,2021,124740,1,CNG,Container,Mumbai,0,77,698907
+Tata,2017,237628,1,Diesel,Trailer,Pune,0,55,213845
+Mahindra,2014,253861,1,Diesel,Tipper,Pune,0,91,200000
+Eicher,2014,276507,2,CNG,Trailer,Chennai,0,52,200000
+Ashok Leyland,2019,784965,1,CNG,Container,Chennai,0,48,200000
+Ashok Leyland,2010,354119,1,Diesel,Tipper,Delhi,0,61,200000
+Mahindra,2013,199143,2,Diesel,Tipper,Mumbai,0,80,200000
+Mahindra,2014,549522,1,Diesel,Container,Bangalore,0,42,200000
+Eicher,2024,315517,2,Diesel,Tanker,Delhi,0,37,368137
+BharatBenz,2019,387497,2,CNG,Tanker,Mumbai,0,87,596212
+BharatBenz,2011,207164,3,Diesel,Tipper,Mumbai,0,65,200000
+Ashok Leyland,2014,593176,3,Diesel,Tanker,Chennai,0,53,200000
+BharatBenz,2021,217280,3,Diesel,Open Body,Bangalore,0,46,495643
+Tata,2023,228031,1,CNG,Trailer,Bangalore,0,41,435980
+BharatBenz,2018,775256,3,CNG,Tipper,Bangalore,0,45,200000
+BharatBenz,2014,677083,1,CNG,Tanker,Pune,0,52,200000
+Tata,2016,658364,1,CNG,Container,Hyderabad,0,34,200000
+Mahindra,2016,124460,3,Diesel,Container,Chennai,0,87,239343
+Eicher,2010,258124,2,Diesel,Trailer,Delhi,0,56,200000
+Ashok Leyland,2011,264532,1,Diesel,Tanker,Pune,0,46,200000
+Tata,2022,567923,2,CNG,Tanker,Pune,0,68,474091
+Mahindra,2019,498345,3,Diesel,Tanker,Pune,0,87,383433
+Eicher,2021,501015,1,Diesel,Open Body,Mumbai,0,91,545445
+Tata,2024,340160,1,CNG,Open Body,Hyderabad,0,87,932372
+Eicher,2022,703983,1,Diesel,Trailer,Hyderabad,1,65,246287
+Mahindra,2012,325987,1,CNG,Open Body,Mumbai,0,60,200000
+Tata,2014,684421,2,Diesel,Open Body,Bangalore,0,45,200000
+Eicher,2017,116203,1,CNG,Container,Chennai,0,37,200000
+Ashok Leyland,2021,737281,1,Diesel,Tipper,Bangalore,0,46,210510
+Tata,2010,367428,1,CNG,Trailer,Pune,1,35,200000
+Ashok Leyland,2012,623695,1,Diesel,Open Body,Delhi,0,59,200000
+Ashok Leyland,2020,276156,1,Diesel,Open Body,Hyderabad,0,78,496391
+Mahindra,2014,335977,3,Diesel,Tanker,Bangalore,0,62,200000
+Ashok Leyland,2018,155570,3,Diesel,Trailer,Hyderabad,0,34,200000
+Mahindra,2014,250244,1,CNG,Container,Bangalore,0,30,200000
+Mahindra,2022,596237,1,Diesel,Container,Chennai,0,68,417900
+Ashok Leyland,2019,239089,2,CNG,Tanker,Bangalore,0,94,521512
+Eicher,2014,175917,2,Diesel,Open Body,Mumbai,0,76,200000
+BharatBenz,2014,535450,3,Diesel,Tipper,Delhi,0,59,200000
+Mahindra,2012,505102,2,CNG,Open Body,Hyderabad,0,59,200000
+Ashok Leyland,2012,617376,1,Diesel,Tipper,Delhi,1,46,200000
+Eicher,2013,700199,1,CNG,Trailer,Delhi,0,72,200000
+Mahindra,2012,711614,1,Diesel,Tanker,Hyderabad,0,33,200000
+Eicher,2017,222312,3,CNG,Tanker,Bangalore,0,79,282624
+BharatBenz,2019,467170,1,Diesel,Container,Chennai,0,51,324473
+BharatBenz,2015,180560,1,Diesel,Tipper,Delhi,0,78,200000
+Ashok Leyland,2022,262890,1,CNG,Open Body,Mumbai,0,85,715049
+Mahindra,2024,430975,1,Diesel,Container,Chennai,0,81,727364
+Ashok Leyland,2021,123686,2,CNG,Container,Pune,0,88,726693
+Mahindra,2016,710482,3,Diesel,Tanker,Chennai,0,67,200000
+Mahindra,2012,216926,1,Diesel,Trailer,Chennai,0,86,200000
+Tata,2016,449445,2,CNG,Tipper,Mumbai,0,54,200000
+Eicher,2019,517010,1,Diesel,Container,Chennai,0,63,272484
+Tata,2021,646562,2,Diesel,Trailer,Hyderabad,0,93,523840
+Ashok Leyland,2020,649991,3,Diesel,Trailer,Mumbai,0,51,225422
+BharatBenz,2015,575893,3,CNG,Tipper,Hyderabad,0,91,200000
+Tata,2016,573138,3,Diesel,Trailer,Chennai,1,35,200000
+Ashok Leyland,2013,734106,3,CNG,Open Body,Hyderabad,0,80,200000
+Tata,2011,575134,3,CNG,Container,Bangalore,0,34,200000
+Ashok Leyland,2015,114323,3,CNG,Open Body,Chennai,0,76,200000
+Tata,2019,291983,2,Diesel,Tanker,Chennai,0,32,200000
+Tata,2015,764743,2,Diesel,Container,Chennai,0,69,200000
+Ashok Leyland,2013,58512,3,Diesel,Open Body,Mumbai,0,44,200000
+Mahindra,2023,92078,1,Diesel,Tipper,Chennai,0,38,406607
+Ashok Leyland,2021,385842,3,Diesel,Tipper,Pune,0,43,287452
+Eicher,2023,589812,1,Diesel,Tanker,Hyderabad,0,33,228275
+Tata,2022,788345,1,CNG,Tanker,Pune,0,52,276805
+Tata,2018,642016,1,Diesel,Container,Hyderabad,0,80,271809
+Mahindra,2015,629205,3,Diesel,Tanker,Delhi,0,44,200000
+BharatBenz,2010,109379,2,Diesel,Tanker,Chennai,1,86,200000
+Tata,2022,82154,3,Diesel,Tipper,Hyderabad,0,34,360586
+Mahindra,2019,224944,2,CNG,Trailer,Chennai,0,81,454429
+BharatBenz,2017,114772,1,Diesel,Tipper,Chennai,0,56,304085
+Mahindra,2012,387827,2,Diesel,Tanker,Pune,0,67,200000
+Ashok Leyland,2023,183515,2,Diesel,Container,Mumbai,0,89,890470
+Mahindra,2021,745275,1,CNG,Trailer,Delhi,0,60,271701
+Ashok Leyland,2018,300869,3,Diesel,Open Body,Hyderabad,1,30,200000
+BharatBenz,2014,182717,2,Diesel,Open Body,Mumbai,0,84,200000
+Mahindra,2017,380388,3,Diesel,Trailer,Mumbai,0,86,269602
+BharatBenz,2019,63224,3,Diesel,Tipper,Mumbai,0,67,592986
+Ashok Leyland,2016,176161,3,CNG,Tanker,Mumbai,0,88,232995
+Eicher,2020,554471,1,Diesel,Tipper,Hyderabad,0,62,304838
+Tata,2022,144270,3,CNG,Container,Chennai,0,78,790987
+Tata,2013,69816,1,CNG,Tipper,Pune,0,30,200000
+BharatBenz,2023,183554,3,CNG,Tanker,Hyderabad,0,58,812405
+Tata,2022,223532,2,CNG,Tanker,Delhi,0,76,725646
+Ashok Leyland,2011,187717,1,CNG,Tanker,Chennai,0,58,200000
+Mahindra,2019,233675,1,Diesel,Tipper,Delhi,0,37,206157
+Tata,2018,257606,3,CNG,Tanker,Pune,0,80,393590
+Tata,2021,675646,2,Diesel,Tanker,Chennai,1,83,316106
+BharatBenz,2023,116358,2,Diesel,Container,Mumbai,0,48,706653
+BharatBenz,2012,194931,1,CNG,Container,Delhi,1,49,200000
+Mahindra,2019,720718,2,Diesel,Tipper,Chennai,0,67,229732
+Tata,2011,188155,3,CNG,Container,Hyderabad,0,59,200000
+Mahindra,2023,557606,1,CNG,Tanker,Mumbai,0,69,494191
+Ashok Leyland,2022,372918,1,CNG,Tanker,Hyderabad,1,87,466747
+BharatBenz,2022,306609,3,Diesel,Tanker,Hyderabad,1,71,564645
+Eicher,2018,605941,2,Diesel,Trailer,Mumbai,0,56,200000
+Tata,2024,525781,3,CNG,Container,Chennai,0,82,738146
+Ashok Leyland,2022,347881,1,CNG,Container,Hyderabad,0,83,650255
+Mahindra,2010,200322,1,CNG,Tanker,Delhi,0,40,200000
+Mahindra,2013,272320,3,Diesel,Tanker,Hyderabad,0,53,200000
+BharatBenz,2017,465008,2,CNG,Tipper,Bangalore,0,91,369202
+Mahindra,2022,613178,2,Diesel,Container,Delhi,0,69,416096
+Tata,2010,608296,1,Diesel,Container,Mumbai,0,32,200000
+Ashok Leyland,2014,660411,3,CNG,Container,Chennai,0,73,200000
+Mahindra,2020,478988,1,CNG,Open Body,Mumbai,0,91,483142
+Mahindra,2017,193326,1,Diesel,Trailer,Hyderabad,0,54,200000
+Ashok Leyland,2018,127454,3,CNG,Open Body,Pune,0,61,301411
+Ashok Leyland,2016,419040,3,CNG,Trailer,Hyderabad,1,43,200000
+BharatBenz,2016,392703,2,Diesel,Trailer,Delhi,0,68,210829
+Mahindra,2011,299321,3,Diesel,Tanker,Chennai,0,32,200000
+BharatBenz,2020,184055,2,Diesel,Tipper,Mumbai,0,54,517324
+BharatBenz,2011,688112,1,CNG,Tipper,Hyderabad,0,71,200000
+Ashok Leyland,2023,780892,1,CNG,Tanker,Bangalore,1,58,221887
+Tata,2022,648260,1,CNG,Tipper,Mumbai,0,54,344034
+Eicher,2014,454032,2,Diesel,Tanker,Pune,0,59,200000
+Ashok Leyland,2013,483816,1,Diesel,Open Body,Mumbai,0,41,200000
+Mahindra,2019,641652,1,Diesel,Tanker,Chennai,0,85,321022
+Mahindra,2023,608924,2,Diesel,Tipper,Chennai,0,49,331836
+BharatBenz,2024,481413,1,Diesel,Trailer,Hyderabad,0,86,1030158
+Ashok Leyland,2018,732736,2,Diesel,Trailer,Pune,0,78,215447
+Tata,2012,505699,2,Diesel,Trailer,Bangalore,0,79,200000
+Ashok Leyland,2023,424999,3,CNG,Tanker,Hyderabad,0,43,351310
+BharatBenz,2011,723034,1,CNG,Tanker,Bangalore,0,38,200000
+Mahindra,2018,663089,2,Diesel,Open Body,Pune,0,67,201862
+Mahindra,2014,162217,2,CNG,Trailer,Chennai,0,57,200000
+BharatBenz,2022,619936,2,CNG,Trailer,Hyderabad,0,87,728904
+Mahindra,2017,61303,2,CNG,Tanker,Pune,0,35,200000
+Mahindra,2017,773035,1,Diesel,Tanker,Mumbai,0,74,200000
+Tata,2014,570547,3,Diesel,Tipper,Pune,0,87,200000
+Tata,2012,759662,3,CNG,Container,Bangalore,0,68,200000
+Ashok Leyland,2013,176209,2,Diesel,Trailer,Chennai,0,42,200000
+Mahindra,2010,178232,1,CNG,Container,Chennai,0,64,200000
+Mahindra,2023,553238,2,Diesel,Container,Chennai,0,66,474895
+BharatBenz,2015,777955,2,CNG,Tanker,Mumbai,0,46,200000
+Ashok Leyland,2015,303973,2,CNG,Tanker,Delhi,0,93,200000
+BharatBenz,2021,651763,3,Diesel,Tipper,Pune,0,58,413261
+Mahindra,2010,582101,3,Diesel,Tanker,Bangalore,0,55,200000
+Ashok Leyland,2023,194097,1,CNG,Open Body,Bangalore,0,68,674890
+BharatBenz,2022,198554,2,Diesel,Tipper,Hyderabad,0,85,1053130
+Eicher,2022,103268,3,CNG,Trailer,Bangalore,1,48,319125
+Tata,2014,440530,3,Diesel,Container,Chennai,0,63,200000
+BharatBenz,2012,600719,1,Diesel,Tipper,Delhi,0,56,200000
+Eicher,2023,427816,1,Diesel,Trailer,Bangalore,0,32,260755
+BharatBenz,2021,288260,2,Diesel,Tipper,Hyderabad,0,46,468216
+Eicher,2013,608819,1,CNG,Open Body,Chennai,0,31,200000
+Mahindra,2022,765472,1,CNG,Container,Hyderabad,1,67,234255
+Mahindra,2022,114288,2,Diesel,Tanker,Hyderabad,0,70,659598
+Tata,2021,437960,2,CNG,Tipper,Chennai,0,69,483653
+Ashok Leyland,2021,697008,2,Diesel,Open Body,Mumbai,0,62,298713
+BharatBenz,2013,631273,2,Diesel,Container,Hyderabad,0,75,200000
+Ashok Leyland,2011,701406,2,CNG,Tipper,Mumbai,1,90,200000
+Mahindra,2020,445141,1,CNG,Open Body,Mumbai,0,37,202954
+Ashok Leyland,2021,456845,3,Diesel,Tanker,Chennai,0,35,219062
+Ashok Leyland,2015,779497,3,Diesel,Open Body,Chennai,0,41,200000
+Eicher,2022,182632,1,Diesel,Container,Bangalore,1,74,464029
+BharatBenz,2016,314500,3,CNG,Tanker,Chennai,0,47,200000
+Mahindra,2015,218484,1,Diesel,Tanker,Chennai,0,64,200000
+BharatBenz,2022,629518,3,Diesel,Tipper,Mumbai,0,60,497219
+Ashok Leyland,2022,281447,1,CNG,Tipper,Chennai,0,89,737468
+Ashok Leyland,2010,392962,1,CNG,Container,Pune,0,63,200000
+Eicher,2015,329922,2,CNG,Trailer,Chennai,0,47,200000
+BharatBenz,2024,570985,2,Diesel,Container,Chennai,0,31,338681
+BharatBenz,2014,226037,1,Diesel,Tipper,Pune,0,31,200000
+Tata,2020,635560,1,CNG,Container,Bangalore,0,94,464792
+Eicher,2017,455804,3,Diesel,Tanker,Delhi,0,43,200000
+Ashok Leyland,2022,432729,2,Diesel,Open Body,Pune,0,72,522535
+Eicher,2010,421000,2,CNG,Tipper,Mumbai,0,76,200000
+BharatBenz,2021,142324,1,Diesel,Tipper,Chennai,0,35,399156
+Eicher,2020,493324,2,CNG,Container,Mumbai,0,49,256501
+Ashok Leyland,2022,524112,3,Diesel,Trailer,Pune,0,62,411434
+Tata,2012,346141,2,CNG,Trailer,Delhi,1,72,200000
+Ashok Leyland,2018,196470,3,CNG,Tanker,Delhi,0,67,314411
+Eicher,2016,678349,1,CNG,Container,Delhi,0,37,200000
+Ashok Leyland,2014,697296,3,CNG,Trailer,Hyderabad,0,76,200000
+Ashok Leyland,2010,546758,2,Diesel,Container,Hyderabad,0,46,200000
+Ashok Leyland,2017,509054,1,CNG,Tanker,Mumbai,0,62,200000
+Tata,2012,331652,1,Diesel,Container,Hyderabad,0,93,200000
+Tata,2010,778744,1,CNG,Trailer,Mumbai,0,60,200000
+Tata,2020,469139,2,Diesel,Tipper,Hyderabad,0,42,247654
+Tata,2016,206498,1,Diesel,Open Body,Hyderabad,0,44,200000
+Tata,2021,714468,3,CNG,Trailer,Mumbai,0,64,331808
+Eicher,2015,684122,3,CNG,Container,Delhi,0,32,200000
+BharatBenz,2019,318615,2,CNG,Tipper,Pune,0,54,392975
+Eicher,2014,656177,1,Diesel,Tipper,Chennai,0,77,200000
+Ashok Leyland,2021,763708,1,Diesel,Tanker,Pune,0,54,238558
+Eicher,2020,619667,1,Diesel,Tanker,Delhi,0,81,370796
+Mahindra,2022,253502,3,CNG,Container,Chennai,0,31,262761
+Tata,2022,307368,2,Diesel,Tipper,Delhi,0,60,535253
+Tata,2019,779532,2,CNG,Tipper,Chennai,0,36,200000
+Tata,2021,616956,2,Diesel,Tanker,Pune,0,50,291404
+Eicher,2018,233321,1,Diesel,Container,Delhi,0,71,323763
+Tata,2019,177834,1,CNG,Container,Bangalore,0,68,435151
+Ashok Leyland,2018,377825,3,CNG,Container,Mumbai,0,76,307027
+Tata,2012,561083,2,Diesel,Trailer,Mumbai,0,66,200000
+Mahindra,2021,614678,3,CNG,Open Body,Hyderabad,0,86,456826
+Tata,2011,592015,3,Diesel,Trailer,Delhi,0,68,200000
+Tata,2010,243510,2,Diesel,Tipper,Delhi,0,61,200000
+BharatBenz,2023,62323,1,Diesel,Tipper,Bangalore,0,70,1070781
+Eicher,2022,122240,2,CNG,Trailer,Chennai,0,50,468438
+Ashok Leyland,2012,549499,1,CNG,Tanker,Hyderabad,0,73,200000
+Ashok Leyland,2015,763936,3,CNG,Tipper,Hyderabad,0,65,200000
+BharatBenz,2022,322670,3,Diesel,Container,Hyderabad,0,84,941487
+Eicher,2010,358623,3,CNG,Trailer,Chennai,1,34,200000
+Eicher,2017,243783,1,Diesel,Trailer,Chennai,0,61,214561
+Tata,2014,650847,2,CNG,Container,Pune,0,52,200000
+Ashok Leyland,2022,174481,1,Diesel,Container,Bangalore,0,94,847271
+Mahindra,2012,88067,2,Diesel,Container,Chennai,0,35,200000
+Mahindra,2015,639738,3,CNG,Tipper,Pune,0,41,200000
+Tata,2019,337313,1,Diesel,Container,Hyderabad,0,36,202586
+Eicher,2023,517016,3,Diesel,Tanker,Delhi,0,64,478123
+Ashok Leyland,2023,154211,2,CNG,Container,Mumbai,0,83,848923
+Tata,2013,779182,2,Diesel,Trailer,Chennai,0,70,200000
+Tata,2022,491460,2,CNG,Trailer,Delhi,0,74,558247
+Eicher,2021,57967,1,Diesel,Tipper,Delhi,0,92,796002
+BharatBenz,2020,110545,3,Diesel,Tanker,Pune,0,39,394494
+Tata,2011,493057,1,Diesel,Open Body,Bangalore,0,50,200000
+Tata,2021,275469,2,Diesel,Tipper,Mumbai,0,69,557651
+Tata,2014,477387,1,CNG,Tipper,Chennai,0,79,200000
+BharatBenz,2013,107022,2,CNG,Trailer,Bangalore,0,43,200000
+BharatBenz,2022,126373,1,CNG,Container,Hyderabad,0,50,653846
+Ashok Leyland,2016,680585,3,Diesel,Open Body,Pune,0,82,200000
+Ashok Leyland,2014,496636,1,Diesel,Open Body,Chennai,0,50,200000
+Eicher,2016,341444,2,CNG,Tipper,Delhi,0,81,200000
+BharatBenz,2015,306553,1,CNG,Trailer,Mumbai,1,46,200000
+Tata,2018,678864,2,CNG,Trailer,Mumbai,0,87,282897
+Eicher,2017,271972,3,Diesel,Container,Bangalore,0,78,268201
+Tata,2021,468647,1,Diesel,Trailer,Chennai,0,37,251856
+BharatBenz,2017,373064,3,Diesel,Open Body,Pune,0,53,234132
+Tata,2014,197603,1,CNG,Container,Hyderabad,1,81,200000
+Mahindra,2016,699714,3,Diesel,Container,Pune,0,37,200000
+Ashok Leyland,2015,471486,1,Diesel,Open Body,Mumbai,0,79,200000
+Mahindra,2010,232051,2,CNG,Open Body,Mumbai,1,91,200000
+Ashok Leyland,2019,609252,3,CNG,Container,Hyderabad,0,61,239076
+Eicher,2011,763226,2,Diesel,Open Body,Delhi,0,54,200000
+Mahindra,2023,679720,2,CNG,Tipper,Hyderabad,1,73,318563
+Mahindra,2023,134080,1,Diesel,Container,Hyderabad,0,41,425620
+Tata,2024,237921,1,Diesel,Trailer,Hyderabad,0,36,419817
+Eicher,2020,501157,2,Diesel,Open Body,Hyderabad,0,42,218147
+Ashok Leyland,2011,638316,1,Diesel,Tipper,Bangalore,1,52,200000
+Eicher,2022,420965,3,Diesel,Trailer,Mumbai,0,92,675044
+Mahindra,2016,756972,2,Diesel,Tipper,Mumbai,0,37,200000
+Ashok Leyland,2019,283103,1,CNG,Trailer,Bangalore,1,93,348567
+Ashok Leyland,2011,642344,2,Diesel,Tanker,Bangalore,0,42,200000
+Tata,2013,490917,2,CNG,Container,Hyderabad,0,43,200000
+Tata,2011,614660,1,CNG,Tanker,Bangalore,0,85,200000
+Mahindra,2014,674771,3,Diesel,Tipper,Chennai,0,55,200000
+BharatBenz,2015,153892,2,CNG,Trailer,Delhi,0,33,200000
+Eicher,2018,339910,3,CNG,Trailer,Hyderabad,0,87,363340
+Eicher,2013,348871,2,CNG,Container,Hyderabad,0,60,200000
+Eicher,2021,421602,1,Diesel,Tanker,Hyderabad,0,59,381752
+Ashok Leyland,2015,587716,3,CNG,Tanker,Pune,0,84,200000
+Tata,2016,126256,2,Diesel,Tipper,Mumbai,0,76,229689
+Mahindra,2018,83787,2,Diesel,Open Body,Mumbai,0,49,249819
+Mahindra,2024,735614,2,CNG,Tanker,Mumbai,1,90,404513
+Ashok Leyland,2011,96850,1,Diesel,Open Body,Hyderabad,0,80,200000
+BharatBenz,2012,133369,3,CNG,Container,Bangalore,0,93,200000
+BharatBenz,2013,707456,1,CNG,Trailer,Chennai,0,33,200000
+Ashok Leyland,2012,406992,1,CNG,Open Body,Hyderabad,0,89,200000
+Tata,2024,117155,1,CNG,Trailer,Hyderabad,0,59,753871
+Eicher,2016,705522,3,CNG,Container,Hyderabad,0,73,200000
+Tata,2022,317491,3,CNG,Container,Delhi,0,50,442258
+Eicher,2011,604970,3,CNG,Container,Bangalore,1,44,200000
+BharatBenz,2019,445755,2,Diesel,Trailer,Delhi,1,32,200000
+Ashok Leyland,2014,671527,1,Diesel,Tanker,Mumbai,1,41,200000
+Tata,2022,402680,1,CNG,Trailer,Chennai,0,62,508893
+Tata,2017,147852,1,CNG,Tipper,Delhi,0,68,283193
+Tata,2010,510385,2,CNG,Container,Mumbai,0,34,200000
+Ashok Leyland,2015,573375,1,CNG,Container,Delhi,0,80,200000
+BharatBenz,2016,143269,3,CNG,Tipper,Bangalore,0,93,353292
+Mahindra,2024,376022,1,CNG,Container,Chennai,0,44,415422
+BharatBenz,2024,575069,3,Diesel,Open Body,Delhi,0,92,1000701
+Ashok Leyland,2018,727623,2,Diesel,Tipper,Mumbai,0,35,200000
+Eicher,2016,400808,3,CNG,Tanker,Bangalore,0,40,200000
+Eicher,2019,230231,1,CNG,Trailer,Pune,0,38,212305
+Ashok Leyland,2019,450187,2,CNG,Container,Bangalore,0,56,258673
+Ashok Leyland,2020,578423,2,Diesel,Tipper,Mumbai,0,37,200000
+BharatBenz,2021,329215,3,Diesel,Tipper,Hyderabad,0,48,472060
+Tata,2021,392829,3,CNG,Open Body,Pune,1,50,255756
+BharatBenz,2011,83691,2,CNG,Tanker,Bangalore,0,32,200000
+Tata,2013,545384,2,CNG,Trailer,Bangalore,0,38,200000
+Eicher,2015,145665,2,Diesel,Tipper,Chennai,1,76,200000
+Eicher,2021,462104,1,CNG,Container,Hyderabad,0,59,367415
+Ashok Leyland,2014,695275,2,CNG,Open Body,Pune,0,63,200000
+Tata,2012,718590,2,CNG,Tanker,Mumbai,0,51,200000
+Tata,2014,236987,3,CNG,Tanker,Bangalore,0,45,200000
+Ashok Leyland,2011,255735,3,Diesel,Open Body,Chennai,0,92,200000
+Mahindra,2013,629365,3,Diesel,Trailer,Bangalore,0,82,200000
+Eicher,2023,236339,1,Diesel,Open Body,Bangalore,0,35,336133
+Mahindra,2020,642278,3,Diesel,Container,Hyderabad,0,91,405874
+Mahindra,2012,514894,2,Diesel,Tipper,Mumbai,0,43,200000
+Ashok Leyland,2015,84518,2,CNG,Open Body,Bangalore,1,32,200000
+Ashok Leyland,2012,502891,1,Diesel,Open Body,Bangalore,0,48,200000
+Eicher,2023,362229,1,Diesel,Tipper,Mumbai,0,93,804176
+Tata,2017,638595,1,CNG,Tanker,Pune,0,88,233475
+Tata,2013,213834,2,Diesel,Trailer,Hyderabad,0,84,200000
+BharatBenz,2023,671424,2,CNG,Tanker,Bangalore,1,79,487527
+BharatBenz,2024,624100,1,CNG,Tipper,Pune,0,62,638636
+BharatBenz,2022,450584,1,Diesel,Tipper,Bangalore,0,94,939101
+BharatBenz,2016,82174,2,CNG,Open Body,Bangalore,0,51,202465
+BharatBenz,2012,670307,1,Diesel,Tanker,Chennai,0,57,200000
+Eicher,2015,605083,1,Diesel,Tipper,Delhi,0,84,200000
+Tata,2010,737687,3,CNG,Open Body,Delhi,0,41,200000
+Ashok Leyland,2020,614871,3,CNG,Container,Mumbai,0,69,317584
+Mahindra,2022,768675,1,Diesel,Trailer,Hyderabad,0,91,452543
+Mahindra,2013,546507,1,CNG,Trailer,Pune,0,91,200000
+Ashok Leyland,2020,535757,1,Diesel,Trailer,Mumbai,0,50,250703
+Mahindra,2020,426742,3,Diesel,Trailer,Bangalore,0,40,223237
+BharatBenz,2024,364925,1,Diesel,Tipper,Bangalore,0,90,1201363
+BharatBenz,2022,253196,1,Diesel,Container,Chennai,0,37,439174
+Tata,2020,697341,3,CNG,Trailer,Mumbai,0,47,215786
+Ashok Leyland,2013,263981,1,Diesel,Tipper,Delhi,0,57,200000
+Eicher,2010,487625,3,Diesel,Open Body,Delhi,0,80,200000
+Mahindra,2022,571481,2,CNG,Tanker,Hyderabad,0,68,429347
+Eicher,2012,462755,2,Diesel,Trailer,Delhi,0,32,200000
+Ashok Leyland,2010,299768,2,CNG,Tanker,Bangalore,0,74,200000
+Ashok Leyland,2014,742797,1,Diesel,Open Body,Mumbai,0,50,200000
+Mahindra,2011,433395,3,Diesel,Open Body,Pune,0,59,200000
+Eicher,2021,223921,3,Diesel,Tipper,Chennai,1,92,493076
+Mahindra,2019,378821,1,CNG,Container,Chennai,0,66,325590
+Tata,2010,527742,3,Diesel,Container,Chennai,0,64,200000
+Mahindra,2024,228570,1,Diesel,Trailer,Delhi,0,85,907801
+Eicher,2015,669328,3,CNG,Open Body,Pune,1,59,200000
+Mahindra,2012,695194,1,CNG,Container,Bangalore,0,93,200000
+Mahindra,2019,782722,2,CNG,Tanker,Pune,0,59,200000
+Ashok Leyland,2014,183241,1,Diesel,Container,Chennai,0,35,200000
+Eicher,2011,252747,1,Diesel,Trailer,Pune,0,46,200000
+BharatBenz,2015,684947,1,Diesel,Open Body,Mumbai,0,82,200000
+Mahindra,2016,100098,3,CNG,Container,Pune,0,75,209985
+Eicher,2014,517243,3,Diesel,Tipper,Bangalore,0,92,200000
+BharatBenz,2012,612060,3,CNG,Tanker,Chennai,0,46,200000
+Mahindra,2021,543671,2,Diesel,Container,Bangalore,0,37,212305
+Eicher,2014,289779,2,Diesel,Tanker,Pune,0,83,200000
+BharatBenz,2024,462811,2,Diesel,Tanker,Chennai,0,85,1036774
+Eicher,2018,640381,2,CNG,Open Body,Bangalore,0,77,238286
+Eicher,2021,145071,2,Diesel,Container,Chennai,0,62,504033
+Mahindra,2020,194063,1,Diesel,Container,Mumbai,0,80,543269
+Eicher,2016,758770,3,Diesel,Tipper,Pune,0,48,200000
+Mahindra,2020,171668,1,Diesel,Trailer,Delhi,0,72,497327
+Mahindra,2015,593625,2,CNG,Trailer,Chennai,0,53,200000
+Mahindra,2017,108653,1,CNG,Tanker,Bangalore,0,55,214267
+Tata,2017,566637,3,Diesel,Open Body,Chennai,0,30,200000
+BharatBenz,2022,92727,1,CNG,Open Body,Mumbai,0,92,1232545
+Tata,2011,104189,2,CNG,Tipper,Hyderabad,0,32,200000
+Eicher,2022,60207,2,Diesel,Trailer,Bangalore,0,45,440576
+Ashok Leyland,2017,645600,3,CNG,Container,Chennai,0,89,212916
+Ashok Leyland,2011,690473,1,CNG,Tipper,Delhi,0,37,200000
+Mahindra,2015,73782,1,Diesel,Open Body,Mumbai,0,82,200000
+BharatBenz,2014,172258,1,Diesel,Open Body,Mumbai,0,84,200000
+Ashok Leyland,2019,663859,2,CNG,Tipper,Delhi,0,57,209704
+Eicher,2014,64743,3,CNG,Tipper,Pune,1,37,200000
+Ashok Leyland,2021,537030,3,CNG,Container,Delhi,0,78,450669
+Tata,2024,370752,2,Diesel,Container,Delhi,0,67,699094
+Tata,2016,112551,2,CNG,Open Body,Hyderabad,0,93,283872
+BharatBenz,2021,418266,1,Diesel,Tanker,Bangalore,0,63,572453
+Eicher,2013,540083,2,Diesel,Tanker,Pune,0,85,200000
+Eicher,2012,290016,2,Diesel,Container,Pune,0,84,200000
+Ashok Leyland,2024,397860,1,Diesel,Trailer,Pune,1,40,259223
+Tata,2013,685310,1,CNG,Open Body,Pune,0,41,200000
+BharatBenz,2019,358112,1,CNG,Tipper,Mumbai,0,47,330599
+Mahindra,2021,517835,3,Diesel,Trailer,Delhi,0,60,353579
+Ashok Leyland,2018,595096,2,Diesel,Open Body,Chennai,0,74,241066
+BharatBenz,2011,592423,3,CNG,Container,Bangalore,0,73,200000
+BharatBenz,2021,359735,2,CNG,Open Body,Chennai,0,42,402285
+Tata,2010,191365,2,Diesel,Tipper,Pune,0,42,200000
+BharatBenz,2015,610897,2,Diesel,Tipper,Hyderabad,0,54,200000
+Mahindra,2024,757173,1,CNG,Tipper,Pune,0,89,555337
+Ashok Leyland,2015,488080,3,CNG,Open Body,Chennai,1,56,200000
+BharatBenz,2019,645642,3,CNG,Open Body,Delhi,0,36,200000
+BharatBenz,2018,105350,2,Diesel,Tipper,Mumbai,0,45,316306
+Mahindra,2014,231196,3,CNG,Tanker,Mumbai,0,37,200000
+Tata,2016,491048,1,CNG,Tanker,Chennai,0,58,200000
+Tata,2022,142769,2,CNG,Trailer,Chennai,0,33,335018
+Ashok Leyland,2017,468184,3,Diesel,Tipper,Delhi,0,61,200000
+Eicher,2015,682336,3,CNG,Tipper,Delhi,0,54,200000
+Ashok Leyland,2020,794748,3,Diesel,Trailer,Pune,0,57,209036
+Mahindra,2020,246416,1,Diesel,Tipper,Hyderabad,0,89,580158
+Tata,2024,402414,1,CNG,Container,Delhi,0,34,344817
+Eicher,2013,163000,3,CNG,Open Body,Delhi,0,44,200000
+BharatBenz,2019,702845,1,CNG,Container,Hyderabad,0,42,206239
+Mahindra,2023,617815,1,Diesel,Tipper,Mumbai,0,79,529663
+Mahindra,2024,195051,2,Diesel,Tipper,Bangalore,0,85,931733
+Mahindra,2019,388365,1,CNG,Tanker,Pune,0,48,234777
+Ashok Leyland,2019,178389,3,Diesel,Tanker,Pune,1,72,293080
+BharatBenz,2011,100081,3,CNG,Trailer,Delhi,0,94,200000
+Mahindra,2016,474528,3,CNG,Container,Hyderabad,0,73,200000
+Tata,2014,72601,1,CNG,Tipper,Delhi,0,71,200000
+Eicher,2017,658577,3,CNG,Tanker,Hyderabad,0,42,200000
+BharatBenz,2019,118323,1,CNG,Tanker,Delhi,1,61,363425
+Tata,2022,496790,1,Diesel,Tipper,Chennai,0,64,480256
+Mahindra,2010,176310,3,CNG,Open Body,Delhi,1,82,200000
+Mahindra,2011,638099,1,CNG,Open Body,Delhi,0,49,200000
+Eicher,2016,473177,3,Diesel,Open Body,Mumbai,0,94,200000
+Tata,2015,355505,1,Diesel,Trailer,Chennai,0,40,200000
+Mahindra,2014,465842,2,Diesel,Tanker,Pune,0,76,200000
+Ashok Leyland,2017,319956,1,CNG,Tipper,Delhi,0,37,200000
+Tata,2012,275391,3,CNG,Tipper,Hyderabad,0,44,200000
+Mahindra,2014,228048,3,Diesel,Tanker,Pune,0,53,200000
+Ashok Leyland,2013,197745,1,Diesel,Trailer,Chennai,0,82,200000
+Tata,2018,475468,1,CNG,Trailer,Mumbai,1,36,200000
+BharatBenz,2022,763087,3,CNG,Tipper,Chennai,0,65,456001
+Tata,2014,203484,3,CNG,Container,Hyderabad,0,54,200000
+Mahindra,2012,532488,2,CNG,Tanker,Hyderabad,0,45,200000
+BharatBenz,2015,314852,1,CNG,Tanker,Delhi,0,88,200000
+Ashok Leyland,2024,128077,1,Diesel,Tanker,Delhi,0,46,530111
+Eicher,2013,391102,1,Diesel,Trailer,Pune,0,94,200000
+Tata,2012,651891,1,Diesel,Container,Bangalore,0,52,200000
+Ashok Leyland,2016,607564,2,Diesel,Open Body,Delhi,0,42,200000
+Eicher,2013,478276,3,Diesel,Open Body,Chennai,0,84,200000
+Tata,2010,679698,2,Diesel,Tipper,Chennai,0,72,200000
+Eicher,2012,421513,1,CNG,Container,Pune,0,88,200000
+BharatBenz,2012,644821,1,Diesel,Open Body,Bangalore,0,56,200000
+BharatBenz,2023,370146,3,Diesel,Container,Mumbai,0,73,877580
+Ashok Leyland,2017,69477,3,Diesel,Trailer,Hyderabad,0,45,200000
+Mahindra,2012,384971,1,Diesel,Tipper,Hyderabad,0,34,200000
+Mahindra,2021,331696,1,Diesel,Tipper,Hyderabad,0,88,616864
+Tata,2023,692927,1,Diesel,Trailer,Bangalore,0,76,512781
+Eicher,2010,620508,2,Diesel,Tanker,Hyderabad,0,49,200000
+BharatBenz,2017,523918,2,Diesel,Open Body,Delhi,0,46,200000
+Ashok Leyland,2015,145556,2,Diesel,Trailer,Delhi,0,70,200000
+Tata,2020,793088,3,Diesel,Tanker,Delhi,0,64,258786
+Ashok Leyland,2021,246375,2,CNG,Container,Bangalore,0,58,436261
+Eicher,2020,161541,3,CNG,Tanker,Delhi,0,63,438479
+Mahindra,2015,739870,3,CNG,Open Body,Mumbai,0,88,200000
+Eicher,2020,101707,2,Diesel,Tipper,Mumbai,0,39,283573
+BharatBenz,2024,446210,1,Diesel,Tipper,Delhi,0,57,706376
+Tata,2010,545916,3,Diesel,Open Body,Chennai,1,39,200000
+Eicher,2018,314237,2,CNG,Open Body,Delhi,0,83,354305
+Ashok Leyland,2012,756291,3,Diesel,Open Body,Chennai,0,33,200000
+BharatBenz,2020,304024,3,CNG,Tanker,Chennai,0,70,609469
+Ashok Leyland,2011,768316,3,Diesel,Trailer,Chennai,0,92,200000
+Tata,2018,283540,3,CNG,Container,Bangalore,0,91,438363
+Ashok Leyland,2010,136346,2,CNG,Container,Delhi,0,48,200000
+Eicher,2020,486542,1,CNG,Tanker,Delhi,0,37,200000
+Mahindra,2023,132409,1,Diesel,Trailer,Hyderabad,0,68,706771
+Tata,2021,224875,1,CNG,Trailer,Mumbai,0,88,740592
+BharatBenz,2011,566540,2,Diesel,Tanker,Chennai,0,69,200000
+Eicher,2011,704587,3,Diesel,Tipper,Delhi,0,51,200000
+Mahindra,2019,784412,2,CNG,Trailer,Bangalore,0,30,200000
+Mahindra,2023,126709,2,Diesel,Open Body,Hyderabad,0,58,605346
+BharatBenz,2010,478745,1,CNG,Tanker,Pune,0,64,200000
+Eicher,2014,702416,3,CNG,Container,Mumbai,0,92,200000
+Ashok Leyland,2013,381607,1,Diesel,Trailer,Chennai,0,78,200000
+Ashok Leyland,2019,454303,1,Diesel,Trailer,Pune,0,64,294468
+Tata,2015,273492,2,Diesel,Open Body,Chennai,0,59,200000
+Tata,2024,240920,1,Diesel,Trailer,Pune,0,52,604962
+BharatBenz,2010,684102,1,CNG,Trailer,Hyderabad,0,51,200000
+Tata,2023,419360,2,Diesel,Container,Bangalore,0,39,352331
+Eicher,2012,79345,1,CNG,Tipper,Bangalore,0,76,200000
+Mahindra,2015,357086,2,CNG,Tanker,Pune,0,62,200000
+Tata,2012,150546,2,CNG,Container,Mumbai,0,42,200000
+Tata,2011,775084,3,Diesel,Open Body,Pune,0,58,200000
+Ashok Leyland,2010,170076,1,CNG,Open Body,Bangalore,0,78,200000
